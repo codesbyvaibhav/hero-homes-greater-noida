@@ -11,7 +11,7 @@ export async function submitToCrm(lead, env) {
   
   // Read key and SRD securely from variables. No hardcoded credentials.
   const sellDoApiKey = env.SELL_DO_API_KEY || env.CRM_API_KEY;
-  const srdCode = env.SELL_DO_SRD;
+  const srdCode = lead.srd || env.SELL_DO_SRD;
 
   if (!crmUrl) {
     console.warn('[CRM Helper] CRM_API_URL is not set. Skipping CRM forward.');

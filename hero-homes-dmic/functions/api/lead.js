@@ -56,6 +56,7 @@ export async function onRequest(context) {
       phone: data.phone,
       email: data.email || 'N/A',
       project_name: data.project_name || 'Hero Homes DMIC',
+      srd: data.srd || context.env.DMIC_SELL_DO_SRD || '6b1fc4e8a2e3a95236f0a382',
       config: data.config || 'All Sizes',
       message: data.message || 'N/A',
       source: data.source || 'Website Form',
