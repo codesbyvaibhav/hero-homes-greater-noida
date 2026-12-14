@@ -49,7 +49,8 @@ export async function submitToCrm(lead, env) {
         },
         form: {
           requirement: {
-            property_type: 'flat'
+            property_type: 'flat',
+            project_name: lead.project_name || 'Hero Homes Greater Noida'
           },
           custom: {},
           note: {
