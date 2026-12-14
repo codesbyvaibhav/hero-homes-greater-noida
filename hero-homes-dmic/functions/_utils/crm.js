@@ -53,7 +53,7 @@ export async function submitToCrm(lead, env) {
           },
           custom: {},
           note: {
-            content: `Project Preference: ${lead.project_name || 'Hero Homes Greater Noida'}
+            content: `Project Preference: ${lead.project_name || 'Hero Homes DMIC'}
 Configuration: ${lead.config || 'All Sizes'}
 User Comments: ${lead.message || 'No additional comments.'}
 Form Source: ${lead.source || 'Website Form'}
@@ -130,7 +130,7 @@ Source URL: ${lead.source_url || ''}`
     last_name: '',
     phone: lead.phone,
     email: lead.email === 'N/A' ? '' : lead.email,
-    project_name: lead.project_name || 'Hero Homes Greater Noida',
+    project_name: lead.project_name || 'Hero Homes DMIC',
     configuration: lead.config || 'All Sizes',
     notes: lead.message || 'No additional comments.',
     lead_source: lead.source || 'Website Form',

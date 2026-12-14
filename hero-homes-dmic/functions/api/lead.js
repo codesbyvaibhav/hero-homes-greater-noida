@@ -48,16 +48,18 @@ export async function onRequest(context) {
       }), { status: 400, headers: corsHeaders });
     }
 
+    const requestUrl = data.source_url || context.request.headers.get('Referer') || 'https://www.herohomenoida.com/hero-homes-dmic/';
+
     // Prepare lead dataset with IP and UTMs
     const lead = {
       name: data.name,
       phone: data.phone,
       email: data.email || 'N/A',
-      project_name: context.env.PROJECT_NAME || data.project_name || 'Hero Homes Greater Noida',
+      project_name: data.project_name || 'Hero Homes DMIC',
       config: data.config || 'All Sizes',
       message: data.message || 'N/A',
       source: data.source || 'Website Form',
-      source_url: data.source_url || context.request.headers.get('Referer') || 'https://herohomenoida.com',
+      source_url: requestUrl,
       ip: ip,
       utm_source: data.utm_source || '',
       utm_medium: data.utm_medium || '',

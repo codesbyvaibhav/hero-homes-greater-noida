@@ -540,6 +540,7 @@ function handleFormSubmit(event, formName) {
       name: name,
       phone: phone,
       email: email,
+      project_name: 'Hero Homes DMIC',
       config: config,
       message: message,
       source: formName,
@@ -570,9 +571,13 @@ function handleFormSubmit(event, formName) {
       name: name,
       phone: phone,
       email: email,
-      project: config,
+      project_name: 'Hero Homes DMIC',
+      project: config && config !== 'All Sizes' ? `Hero Homes DMIC - ${config}` : 'Hero Homes DMIC',
+      config: config,
+      configuration: config,
       message: message,
       source: formName,
+      source_url: utm.source_url,
       timestamp: new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' })
     });
     

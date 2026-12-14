@@ -8,8 +8,8 @@ export async function sendLeadEmail(lead, env) {
   const brevoApiKey = env.BREVO_API_KEY || env.EMAIL_API_KEY;
   const emailTo = env.EMAIL_TO || 'enquiry.homelynk@gmail.com';
   const emailFrom = env.EMAIL_FROM || 'hosting.newdomain@gmail.com';
-  const emailFromName = env.EMAIL_FROM_NAME || env.PROJECT_NAME || 'Hero Homes Greater Noida';
-  const projectName = env.PROJECT_NAME || lead.project_name || 'Hero Homes Greater Noida';
+  const projectName = lead.project_name || 'Hero Homes DMIC';
+  const emailFromName = lead.project_name || 'Hero Homes DMIC';
 
   if (!brevoApiKey) {
     console.warn('[Email Helper] BREVO_API_KEY is not set. Skipping email notification.');

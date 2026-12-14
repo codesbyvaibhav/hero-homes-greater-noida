@@ -49,15 +49,19 @@ export async function onRequest(context) {
     }
 
     // Prepare lead dataset with IP and UTMs
+    const requestUrl = data.source_url || context.request.headers.get('Referer') || 'https://herohomenoida.com';
+    const isDmicPage = requestUrl.toLowerCase().includes('/hero-homes-dmic');
+    const defaultProjectName = isDmicPage ? 'Hero Homes DMIC' : (context.env.PROJECT_NAME || 'Hero Homes Greater Noida');
+
     const lead = {
       name: data.name,
       phone: data.phone,
       email: data.email || 'N/A',
-      project_name: context.env.PROJECT_NAME || data.project_name || 'Hero Homes Greater Noida',
+      project_name: data.project_name || defaultProjectName,
       config: data.config || 'All Sizes',
       message: data.message || 'N/A',
       source: data.source || 'Website Form',
-      source_url: data.source_url || context.request.headers.get('Referer') || 'https://herohomenoida.com',
+      source_url: requestUrl,
       ip: ip,
       utm_source: data.utm_source || '',
       utm_medium: data.utm_medium || '',
