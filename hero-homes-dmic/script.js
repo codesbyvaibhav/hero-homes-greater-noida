@@ -250,26 +250,36 @@ function openEnquiryModal(source) {
   // Auto-select the configuration dropdown option
   const configSelect = document.getElementById('modal-config');
   if (configSelect) {
-    if (source.includes('3 BHK + 2T') || source.includes('2 BHK')) {
-      configSelect.value = '3 BHK + 2T';
-    } else if (source.includes('3 BHK + 3T') || source.includes('3 BHK')) {
-      configSelect.value = '3 BHK + 3T';
-    } else if (source.includes('3 BHK + Servant') || source.includes('4 BHK')) {
-      configSelect.value = '3 BHK + Servant';
+    if (source.includes('2 BHK + Study') || source.includes('1440')) {
+      configSelect.value = '2 BHK + Study (1440 Sq. Ft.)';
+    } else if (source.includes('2 BHK') || source.includes('1225')) {
+      configSelect.value = '2 BHK (1225 Sq. Ft.)';
+    } else if (source.includes('3 BHK + 3 Toi') || source.includes('1685')) {
+      configSelect.value = '3 BHK + 3 Toi. (1685 Sq. Ft.)';
+    } else if (source.includes('3 BHK + Study') || source.includes('1925')) {
+      configSelect.value = '3 BHK + Study (1925 Sq. Ft.)';
+    } else if (source.includes('3 BHK + Servant') || source.includes('2100')) {
+      configSelect.value = '3 BHK + Servant (2100 Sq. Ft.)';
     } else {
       configSelect.value = 'All Sizes';
     }
   }
   
-  if (source.includes('3 BHK + 2T') || source.includes('2 BHK')) {
-    modalTitle.innerText = 'Enquire: 3 BHK + 2 Toilets';
-    modalDesc.innerText = 'Request layout blueprint details & pricing list for 3 BHK + 2 Toilets (1,656 - 1,674 sq ft).';
-  } else if (source.includes('3 BHK + 3T') || source.includes('3 BHK')) {
-    modalTitle.innerText = 'Enquire: 3 BHK + 3 Toilets';
-    modalDesc.innerText = 'Request layout blueprint details & pricing list for 3 BHK + 3 Toilets (1,937.52 sq ft).';
-  } else if (source.includes('3 BHK + Servant') || source.includes('4 BHK')) {
-    modalTitle.innerText = 'Enquire: 3 BHK + Servant';
-    modalDesc.innerText = 'Request layout blueprint details & pricing list for 3 BHK + 3T + Servant Room (2,289.34 sq ft).';
+  if (source.includes('2 BHK + Study') || source.includes('1440')) {
+    modalTitle.innerText = 'Enquire: 2 BHK + Study (1,440 Sq. Ft.)';
+    modalDesc.innerText = 'Request blueprint & EOI details for 2 BHK + Study (1,440 Sq. Ft. — EOI Amount: ₹2 Lacs).';
+  } else if (source.includes('2 BHK') || source.includes('1225')) {
+    modalTitle.innerText = 'Enquire: 2 BHK (1,225 Sq. Ft.)';
+    modalDesc.innerText = 'Request blueprint & EOI details for 2 BHK (1,225 Sq. Ft. — EOI Amount: ₹2 Lacs).';
+  } else if (source.includes('3 BHK + 3 Toi') || source.includes('1685')) {
+    modalTitle.innerText = 'Enquire: 3 BHK + 3 Toi. (1,685 Sq. Ft.)';
+    modalDesc.innerText = 'Request blueprint & EOI details for 3 BHK + 3 Toilets (1,685 Sq. Ft. — EOI Amount: ₹3 Lacs).';
+  } else if (source.includes('3 BHK + Study') || source.includes('1925')) {
+    modalTitle.innerText = 'Enquire: 3 BHK + Study (1,925 Sq. Ft.)';
+    modalDesc.innerText = 'Request blueprint & EOI details for 3 BHK + Study (1,925 Sq. Ft. — EOI Amount: ₹3 Lacs).';
+  } else if (source.includes('3 BHK + Servant') || source.includes('2100')) {
+    modalTitle.innerText = 'Enquire: 3 BHK + Servant (2,100 Sq. Ft.)';
+    modalDesc.innerText = 'Request blueprint & EOI details for 3 BHK + Servant (2,100 Sq. Ft. — EOI Amount: ₹4 Lacs).';
   } else {
     modalTitle.innerText = 'Enquire Now';
     modalDesc.innerText = 'Fill the form below to receive brochure, pricing lists, and site visit schedules.';
@@ -625,12 +635,16 @@ function openBottomSheetForm(source) {
     // Auto-select the configuration dropdown option
     const sheetConfigSelect = document.getElementById('sheet-config');
     if (sheetConfigSelect) {
-      if (source && (source.includes('3 BHK + 2T') || source.includes('2 BHK'))) {
-        sheetConfigSelect.value = '3 BHK + 2T';
-      } else if (source && (source.includes('3 BHK + 3T') || source.includes('3 BHK'))) {
-        sheetConfigSelect.value = '3 BHK + 3T';
-      } else if (source && (source.includes('3 BHK + Servant') || source.includes('4 BHK'))) {
-        sheetConfigSelect.value = '3 BHK + Servant';
+      if (source && (source.includes('2 BHK + Study') || source.includes('1440'))) {
+        sheetConfigSelect.value = '2 BHK + Study (1440 Sq. Ft.)';
+      } else if (source && (source.includes('2 BHK') || source.includes('1225'))) {
+        sheetConfigSelect.value = '2 BHK (1225 Sq. Ft.)';
+      } else if (source && (source.includes('3 BHK + 3 Toi') || source.includes('1685'))) {
+        sheetConfigSelect.value = '3 BHK + 3 Toi. (1685 Sq. Ft.)';
+      } else if (source && (source.includes('3 BHK + Study') || source.includes('1925'))) {
+        sheetConfigSelect.value = '3 BHK + Study (1925 Sq. Ft.)';
+      } else if (source && (source.includes('3 BHK + Servant') || source.includes('2100'))) {
+        sheetConfigSelect.value = '3 BHK + Servant (2100 Sq. Ft.)';
       } else {
         sheetConfigSelect.value = 'All Sizes';
       }
