@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | Hero Homes Greater Noida</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="/images/favicon-192.png">
+  <style>
+    @font-face {
+      font-family: "Manrope";
+      src: url("/fonts/manrope-v20-latin-regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Manrope";
+      src: url("/fonts/manrope-v20-latin-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      src: url("/fonts/plus-jakarta-sans-v12-latin-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --color-primary: #2F2A27;
+      --color-accent: #E6332A;
+      --color-bg-white: #F5F1E8;
+      --color-card: #FCF9F4;
+      --color-text-dark: #2F2A27;
+      --color-text-muted: #6E6864;
+      --radius-large: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background-color: var(--color-bg-white);
+      background-image:
+        linear-gradient(to right, rgba(228, 219, 207, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(228, 219, 207, 0.25) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: var(--color-text-dark);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .error-card {
+      background-color: var(--color-card);
+      border: 1px solid rgba(47, 42, 39, 0.08);
+      border-radius: var(--radius-large);
+      max-width: 560px;
+      width: 100%;
+      padding: 48px 36px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    }
+
+    .logo-container {
+      margin-bottom: 28px;
+    }
+
+    .logo-img {
+      max-height: 50px;
+      width: auto;
+    }
+
+    .error-code {
+      display: inline-block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      background-color: rgba(230, 51, 42, 0.1);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--color-primary);
+    }
+
+    p {
+      font-size: 1.02rem;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 28px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--color-accent);
+      color: #ffffff;
+      box-shadow: 0 4px 15px rgba(230, 51, 42, 0.2);
+    }
+
+    .btn-primary:hover {
+      background-color: #c92720;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--color-primary);
+      color: var(--color-primary);
+      background-color: transparent;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--color-primary);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <main class="error-card">
+    <div class="logo-container">
+      <a href="/">
+        <img src="/images/logo.webp" alt="Hero Homes Greater Noida" class="logo-img" width="160" height="45">
+      </a>
+    </div>
+    <span class="error-code">Error 404</span>
+    <h1>Page Not Found</h1>
+    <p>The page you are looking for may have moved or no longer exists. Explore our luxury residences in Greater Noida from the homepage or view current pricing.</p>
+    <div class="button-group">
+      <a href="/" class="btn btn-primary">Go to Homepage</a>
+      <a href="/pricing" class="btn btn-outline">View Pricing &amp; Floor Plans</a>
+    </div>
+  </main>
+</body>
+</html>

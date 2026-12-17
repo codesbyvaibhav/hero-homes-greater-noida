@@ -1,0 +1,10 @@
+{
+  "specVersion": "0.91",
+  "host": {
+    "displayName": "Hero Homes Greater Noida",
+    "identifier": "did:web:www.herohomenoida.com",
+    "documentationUrl": "https://www.herohomenoida.com/llms.txt",
+    "logoUrl": "https://www.herohomenoida.com/images/logo.webp"
+  },
+  "entries": []
+}
